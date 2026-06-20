@@ -1,0 +1,12 @@
+{
+  "name": "railway-track-selenium-tests",
+  "version": "1.0.0",
+  "description": "Selenium E2E tests for Railway Track Cost Reduction System",
+  "scripts": {
+    "test": "mocha *.spec.js --timeout 30000"
+  },
+  "devDependencies": {
+    "mocha": "^10.4.0",
+    "selenium-webdriver": "^4.20.0"
+  }
+}
